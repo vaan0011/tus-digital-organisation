@@ -131,6 +131,18 @@ Mögliche Inhalte:
 
 Auch diese Inhalte werden vor öffentlicher Veröffentlichung freigegeben und nach Ablauf automatisch deaktiviert.
 
+#### Vertiefung: „TuS Zukunftsplatz“ als zeitlich begrenzter Pilot (02.12.2026)
+
+Der geplante öffentliche Schwerpunkt liegt zunächst auf **Ausbildungs- und Praktikumschancen** regionaler Partner. Duale Studienplätze können ergänzt werden; allgemeine Vollzeitstellen sind kein Startschwerpunkt. Das Differenzierungsmerkmal ist nicht Anzeigenvolumen, sondern die Kombination aus regionalen Arbeitgeberporträts, authentischen Berufs-/Azubi-Einblicken und freiwilligen Begegnungsformaten (z. B. Zukunftsmeile, Azubi-Cup oder Ausbildungsmesse im Fußballstil). Die Veranstaltungen sind Ideen, keine bestätigten Termine.
+
+**Vorgeschlagener Validierungspilot:** sechs Monate, sechs bis zehn freiwillige Bestandsunternehmen; wenige kuratierte Beiträge und eine klar benannte redaktionelle Pflegeverantwortung. Jede Ausschreibung braucht Quelle/Partner, Ort, Art, externen Bewerbungslink, Freigabe, Veröffentlichungs- und Ablaufdatum sowie einen Aktualitätscheck. Bewerbung und Lebenslauf bleiben beim Betrieb; der TuS baut kein Bewerbermanagement. Der Partner kann Inhalte vorbereiten, der TuS gibt öffentliche Inhalte frei. Der Hub ist spätere Partner-Eingabe-/Nutzungsschicht; das öffentliche Homepage-Modul ist nur die freigegebene Ansicht derselben Information.
+
+**Erfolgsgate:** datensparsame, aggregierte Aufrufe/Weiterklicks nur bei geeigneter datenschutzkonformer Umsetzung; zusätzlich qualitative Rückmeldung der Partner zu passenden Kontakten, tatsächlich entstandenen Praktika und Ausbildungsstarts, soweit freiwillig und belegbar. Kein Versprechen konkreter Bewerberzahlen. Ohne Nachfrage oder verlässliche Pflege nicht skalieren.
+
+**Partnerwert:** regionale Bekanntheit und Berufsorientierung vor reiner Werbeplatzierung; ein bestehender Bandenpartner kann freiwillig Ausbildungsangebote und echte Einblicke beitragen, ohne Sponsorenstufe oder hierarchische Aufwertung. Soziales Engagement darf nur anhand realer Aktivitäten kommuniziert werden.
+
+**Grenzen:** kein Zugriff der Partner auf Mitglieds-, Jugend- oder Kontaktdaten; keine personalisierte Werbung oder unaufgeforderte Akquise Minderjähriger; Aufsicht, Datenschutz, Bildrechte, Einwilligungen und redaktionelle Freigaben vor Produktivbetrieb klären. Der Pilot ist eine fachliche Hypothese, **kein Umsetzungs-, Budget-, Produkt- oder Terminbeschluss**.
+
 ### 6. Medien- und Content-Bibliothek
 
 Partner sollen auf freigegebene Inhalte zugreifen können, mit denen sie ihre Partnerschaft und ihr soziales/regionales Engagement glaubwürdig kommunizieren können.
