@@ -100,6 +100,21 @@ Jugendteams, Mädchenfußball, Camps, Trainer- und Schiedsrichterentwicklung, Au
 
 Ausbildung, Recruiting, Arbeitgeberdarstellung, FSJ, Azubi-Formate und eine mögliche Ausbildungsmesse im Fußballstil.
 
+#### 4.3.1 TuS Zukunftsplatz – Ausbildungs- und Berufsorientierung (Pilotkonzept vom 02.12.2026)
+
+**Leitidee:** „Mehr als Sport. Chancen fürs Leben.“ Der TuS verbindet Jugendliche und Familien mit regionalen Ausbildungs- und Praktikumsmöglichkeiten seiner Partner. Unternehmen gewinnen eine glaubwürdige lokale Bühne für Berufsbilder, Ausbildung und persönliche Begegnungen. **Keine klassische Jobbörse und kein eigener Bewerbungsdienst.**
+
+- **Startfokus:** Ausbildung und Praktika; duales Studium bei Bedarf; reguläre Stellenangebote frühestens nach belegtem Nutzen.
+- **Unterschied zum Jobportal:** kurze authentische Arbeitgeber- und Azubi-Geschichten, freiwillige Berufseinblicke, ggf. Azubi-Cup/Zukunftsmeile oder Ausbildungsmesse im Fußballstil – alles nur nach organisatorischer Prüfung und Freigabe.
+- **Partnernutzen:** regionale Arbeitgeberbekanntheit, potenzielle Nachwuchskontakte und sichtbares Engagement durch echte Berufsorientierung; keine Garantie für Bewerbungen oder Vermittlungen.
+- **Öffentlicher Weg:** knappe, aktuelle Ausschreibung und Link direkt zur Bewerbung beim Betrieb; weder Bewerberkonten noch Lebensläufe oder Bewerbungsverwaltung beim TuS.
+- **Pilot-Hypothese:** 6–10 freiwillig mitwirkende Bestandsunternehmen, sechs Monate, wenige kuratierte Angebote und regelmäßige Aktualitätsprüfung. Keine automatische Entstehung eines neuen Projekts oder bereits freigegebener Produktivstart.
+- **Erfolgsmessung:** Nutzung und freiwillige Weiterklicks datensparsam/aggregiert prüfen; Unternehmen qualitativ nach passenden Kontakten, Praktika und tatsächlich belegbaren Ergebnissen befragen. Nach sechs Monaten Fortführung, Anpassung oder Einstellung anhand tatsächlichen Nutzens entscheiden.
+- **Schutz und Pflege:** keine Weitergabe von Mitglieder-/Jugenddaten an Unternehmen; keine ungefragte Direktansprache Minderjähriger; klare redaktionelle Freigabe, Ablaufdatum und verantwortliche Pflege; keine unbelegten Erfolgszahlen oder Partnerzusagen.
+- **Systemgrenze:** Jobs und Freigaben gehören zur bestehenden gemeinsamen Partnerdatenlogik des Partner Hub (vgl. `../../projects/partner-hub/FUNCTIONAL-SCOPE.md` und ADR-0008); die Homepage zeigt nur freigegebene Inhalte, ohne separate Jobdatenbank. Keine Gold-/Silber-/Bronze-Partnerlogik und keine Pflicht zur kostenpflichtigen Höherstufung; ein einfacher Mehrwert für bestehende Partner, zusätzliche Kampagnen nur individuell vereinbaren.
+
+**Status:** fachliche Richtung zur Sicherung angenommen; Pilot, Verantwortliche, Ressourcen, Rechts-/Datenschutzprüfung, teilnehmende Unternehmen und Veröffentlichung sind noch nicht freigegeben.
+
 #### 4.4 Gesundheit & Sicherheit
 
 Erste Hilfe, Prävention, Gesundheit, Arbeitsschutz, Sportgesundheit und Sicherheit.
