@@ -345,3 +345,14 @@ Neue Dokumentation wird nur ergänzt, wenn sie wiederkehrende Arbeit tatsächlic
 - Ein Versand oder Kontakt ist nicht belegt. Wipfler wird daher als vorbereiteter, noch nicht aktiv kontaktierter Vergleichskandidat geführt.
 - Die aktive Versorgungsklärung umfasst damit: Zolk angefragt/Rückmeldung offen, Böllinger Status offen, Wipfler Unterlage bereit/Kontaktfreigabe offen; Thome ausgeschieden.
 - Zeitkritisch bleibt die Januarversorgung am 05.01., 09./10.01. und 23./24.01.2027. Keine Lieferanten-, Preis-, Vertrags-, Rabatt- oder Exklusivitätszusage.
+
+### Update 02.12.2026 – TuS Zukunftsplatz: Ausbildungs- und Karrierechancen im Partnernetzwerk
+
+- **Strategische Richtung positiv aufgenommen:** „TuS Zukunftsplatz – Mehr als Sport. Chancen fürs Leben.“ Kein allgemeines Stellenportal, sondern kuratierte regionale Ausbildungs-/Praktikumsmöglichkeiten, Arbeitgeber-/Azubi-Einblicke und später bei Bedarf freiwillige Begegnungsformate.
+- **Nutzenhypothese:** Ausbildungs- und Berufsorientierung für Jugendliche/Familien sowie regionale Arbeitgeberbekanntheit, qualifizierte Kontakte und glaubwürdige Partnerstories für Unternehmen. Bestehende Partner können ein neues Engagement ergänzen, ohne Gold-/Silber-/Bronze-Hierarchie oder Upselling-Druck.
+- **Vorgeschlagener Pilot, nicht gestartet:** 6–10 freiwillige Unternehmen, sechs Monate; zuerst Ausbildung/Praktika, duales Studium optional, allgemeine Stellen später nur nach Nutzennachweis.
+- **Messung und Stop-Gate:** datensparsame Nutzungs-/Weiterklick-Auswertung, freiwillige Rückmeldungen zu Kontaktqualität, Praktika/Ausbildungsstarts; Aktualitätsaufwand und Nachfrage beobachten; bei ausbleibendem Nutzen keine Ausweitung.
+- **Bestehende Zuständigkeit nutzen:** in `README.md` und `../../projects/partner-hub/FUNCTIONAL-SCOPE.md` präzisiert. Jobs und Freigaben nicht als eigene Dateninsel implementieren; Homepage zeigt nur freigegebene Einträge, Bewerbungen gehen an Unternehmen.
+- **Offen vor Umsetzung:** fachlicher Owner, Redaktions-/Ablaufpflege, Partnerinteresse, Jugendschutz/Datenschutz/Bildrechte, Veröffentlichungsprozess, Erfolgsmessung sowie organisatorische Kapazität. Keine Partnerzusagen, kein veröffentlichter Dienst und keine automatische Datenfreigabe.
+- **Drive-Arbeitsgrundlage:** bestehendes „02 | Partnerkonzept – Rollen, Projekte und Erlösmodelle“ mit Pilotnotiz; keine parallele Sponsoringstrategie.
+
