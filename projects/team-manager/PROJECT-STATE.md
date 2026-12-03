@@ -74,6 +74,16 @@ Vor Veröffentlichung oder produktivem Seed-Import müssen die betroffenen Daten
 - Custom Post Types versus eigene Tabellen wird erst aus dem technischen Schema entschieden.
 - Es wird kein großes kombiniertes Plugin-Inkrement begonnen.
 
+### UI-Entwurf und Homepage-Anbindung (03.12.2026)
+
+- **Interaktiver Frontend-/Admin-Konzeptentwurf erstellt**, kein installierbares Plugin und kein produktiver Deployment-Schritt.
+- Öffentliche Teamseite und WordPress-ähnliche Pflegeoberfläche sind im **gleichen zentralen Designprototyp** der TuS-Homepage verankert: `index.html`, Abschnitt `#tmm-demo`.
+- Verbindlicher visueller Artefaktort: [TuS Homepage – Designprototyp / index.html](https://drive.google.com/file/d/1AmGVmmPI16ipugsIHjp-7te0UJCX0Z9z/view), ergänzt in der bestehenden Datei `TUS-DESIGN-REGELN.md` des gleichen Drive-Ordners. Keine parallele Prototyp-Source-of-Truth in GitHub.
+- Demonstriert: Mannschaftsauswahl und Filter (Herren, Frauen, JSG, TuS-Jugend), öffentliche Teamdetailansicht, Wechsel zur Adminansicht, Bearbeitung des sichtbaren Mannschaftsnamens, Kurztexts und der öffentlichen Trainingshinweise, direkte Vorschau und Zurücksetzen.
+- **Technische Grenze:** Änderungen nur im Browser-Arbeitsspeicher, keine Datenspeicherung, kein WordPress-Backend, kein Import, keine Veröffentlichung. Die Demo bleibt unabhängig vom späteren fachlichen Datenmodell.
+- Basis sind ausschließlich nicht-private Mannschafts- und Trainingsinformationen aus `SEASON-2026-27.md`. Außenplan nicht als bestätigter Winterplan ausgeben; ungeklärte JSG-Bezeichnungen, Zeiten und Personenveröffentlichungen bleiben offen.
+- **Abnahme-/Umsetzungsfolge:** zuerst UX-Konzept abstimmen und die neun fachlichen Klärfälle kontrolliert bearbeiten; danach ein kleines funktionales Plugin-Inkrement auf Staging mit stabiler `team_id` / `team_season_id`, Training-Perioden/Resource-Links und öffentlicher lesender Ansicht. Die Theme- und Plugin-Grenze aus ADR-0011/0013 und der Provider-Gate aus ADR-0012 bleiben gültig.
+
 ### Active Development
 
 Dokumentationsbranch für Datenstandard, Saisonstand und Architekturentscheidung. Funktionaler Plugin-Code wurde noch nicht begonnen.
