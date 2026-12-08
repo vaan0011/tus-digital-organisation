@@ -14,11 +14,11 @@ Die gemeinsame Mannschaftsidentität, die saisonale Historie und die reale Train
 
 ### Current Goal
 
-Die aus den realen Quellen abgeleiteten Saison- und Trainingsdaten werden fachlich bereinigt. Danach wird ein kleines vertikales Plugin-Inkrement vorbereitet: Mannschaftssaison, Trainingsressourcen, Trainingsserie, Konfliktprüfung und lesende Trainingsübersicht.
+Die bestehende UX-Demo wird als kleines installierbares WordPress-Plugin für Mannschaftsidentität und saisonbezogene öffentliche Darstellung umgesetzt. Das vollständige Trainings- und Ressourcenmodell einschließlich Konfliktprüfung bleibt ein separates Folgeinkrement.
 
 Parallel bleibt der bereits beschlossene Provider-Spike für das Matchdaten-Modul offen.
 
-Es existiert noch kein Team-Manager-Plugin-Code.
+Ein erstes installierbares Plugin-MVP 0.1.0 wurde erstellt. Der Code ist noch nicht auf einer echten WordPress-Testinstallation ausgeführt und bleibt bis zur Staging-Abnahme Entwicklungsstand.
 
 ### Verified
 
@@ -84,17 +84,29 @@ Vor Veröffentlichung oder produktivem Seed-Import müssen die betroffenen Daten
 - Basis sind ausschließlich nicht-private Mannschafts- und Trainingsinformationen aus `SEASON-2026-27.md`. Außenplan nicht als bestätigter Winterplan ausgeben; ungeklärte JSG-Bezeichnungen, Zeiten und Personenveröffentlichungen bleiben offen.
 - **Abnahme-/Umsetzungsfolge:** zuerst UX-Konzept abstimmen und die neun fachlichen Klärfälle kontrolliert bearbeiten; danach ein kleines funktionales Plugin-Inkrement auf Staging mit stabiler `team_id` / `team_season_id`, Training-Perioden/Resource-Links und öffentlicher lesender Ansicht. Die Theme- und Plugin-Grenze aus ADR-0011/0013 und der Provider-Gate aus ADR-0012 bleiben gültig.
 
+### Plugin-MVP 0.1.0 – Entwicklungsstand (07.12.2026)
+
+- **Implementiert:** `plugin/tus-team-manager/` mit eigenem PHP-Einstieg und kleinem öffentlichem CSS; installierbares ZIP `tus-team-manager-0.1.0.zip` im bestehenden [Google-Drive-Ordner Team Manager](https://drive.google.com/drive/folders/1hh5zPTjCzEMraz4sxOVmjeG552XVWIvY).
+- **Persistente V1:** Zwei nicht öffentliche WordPress-Custom-Post-Types (`tus_tm_team`, `tus_tm_team_season`) mit nativer WP-Verwaltung und POST-/Metadaten-Speicherung; dauerhafter lesbarer `team_id`-Schlüssel und eindeutige `team_season_id` je Mannschaft/Saison. Namenswechsel ändern den Schlüssel nicht; Saison-/Team-Zuordnung nach erster Anlage gesperrt.
+- **Bewusste Modellgrenze:** Eine Saison wird im ersten Inkrement als validierter Schlüssel `YYYY/YY` pro Mannschaftssaison geführt, **nicht** als eigenes `season`-Objekt. Vor Trainings-/Ressourcen- und Saisonwechsel-Funktionen ist die eigenständige Saison-Entität gemäß `DATA-STANDARD.md` nachzuziehen; historische Zuordnungen bleiben dabei unverändert.
+- **Freigabegate:** Nur `publish` **und** `_tus_tm_quality=confirmed` mit gültigem eindeutigen Saison-Schlüssel ergeben öffentliche Ausgabe. Nicht geprüfte, ungültige oder doppelte Saisondatensätze bleiben unsichtbar.
+- **Öffentlicher Leseweg:** `[tus_tm_teams season="2026/27"]` und `[tus_tm_team id="herren-1" season="2026/27"]` ohne zusätzliche Homepage-Datenwelt. Markendarstellung folgt WordPress-Theme-Tokens statt Plugin-Hexfarben.
+- **Sicherheits-/Privacy-Grenzen:** Form-Nonce, Edit-Capability, Sanitization/Escaping, öffentliche Daten nur mit expliziter Freigabe. Keine privaten Trainerkontakte, keine Seed-Imports und keine externen Spiel-Abrufe.
+- **Tests:** PHP 8.4 CLI Syntaxprüfung für Hauptdatei und Testskript **bestanden**; `tests/smoke.php` mit 15 isolierten Assertions **bestanden** (IDs, Saisonvalidierung, Dubletten, Sichtbarkeit, Escaping, Nonce). Diese Stubs ersetzen keine echte WordPress-End-to-End-Prüfung.
+- **Nicht produktionsreif:** keine Installation auf WordPress, keine Bestätigung der produktiven PHP-/WP-Version, keine Browser-/Admin-Abnahme, keine geprüften Rollen und keine durchgehende Persistenzprüfung mit realer Datenbank. Das Paket ist **Staging-Kandidat, noch kein Last Known Good**.
+- **Kein Produktiv-Deployment oder Änderung am Homepage-Prototyp** in diesem Inkrement. Der bereits freigegebene visuelle Entwurf bleibt Referenz.
+
 ### Active Development
 
-Dokumentationsbranch für Datenstandard, Saisonstand und Architekturentscheidung. Funktionaler Plugin-Code wurde noch nicht begonnen.
+Branch `feat/team-manager-mvp-0-1-0`; neuer Plugin-Code im Review. Kein Merge ohne Freigabe gemäß `roles/wordpress-developer/development-standard.md`.
 
 ### Next Meaningful Step
 
-1. die neun offenen Datenklärungen mit Jugendleitung bzw. Planverantwortlichen auflösen,
-2. bestätigte, nicht personenbezogene Seed-Daten aus `SEASON-2026-27.md` erzeugen,
-3. technisches Schema und Migrationen für `team`, `team_season`, Ressourcen und Trainingsserien entwerfen,
-4. ein kleines vertikales Inkrement mit Konfliktprüfung gegen Sperrungen/Sondertermine und lesender Wochenansicht umsetzen,
-5. parallel den Sportmedia-Provider-Spike fortführen.
+1. Plugin 0.1.0 auf einer vom Produktivsystem getrennten WordPress-Testinstallation installieren und Create/Edit/Reload, Rechte, Nonces, Freigaben, Shortcodes und Theme-Kompatibilität mit realer Datenbank prüfen.
+2. Produktive WP-/PHP-Baseline erfassen; danach Plugin-Header/Kompatibilitätsangaben, technische Testabnahme und Review/Go-No-Go festlegen.
+3. Die neun offenen fachlichen Saison- und Trainingsklärungen mit Jugendleitung/Planverantwortlichen lösen, bevor reale Seeds oder Trainingspläne veröffentlicht werden.
+4. Eigenständiges `season`-Objekt und periodisierte Trainings-/Ressourcen-Daten gemäß `DATA-STANDARD.md` im folgenden abgegrenzten Inkrement implementieren; danach Konfliktprüfung/Platzbelegung anbinden.
+5. Sportmedia-Provider-Spike für die Matchdaten separat fortführen.
 
 ## Relationship to other documents
 

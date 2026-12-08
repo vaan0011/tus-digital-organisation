@@ -12,6 +12,13 @@ Es ersetzt die verteilte manuelle Pflege von Mannschaftsseiten, Saisonangaben, J
 
 WordPress-Seiten, Trainingspläne, Platzbelegung und Spielankündigungen sind keine voneinander unabhängigen Datenquellen.
 
+## Plugin-MVP 0.1.0 (Staging-Kandidat)
+
+- Quellcode: [`plugin/tus-team-manager/`](plugin/tus-team-manager/)
+- Installierbare ZIP-Testversion im [bestehenden Drive-Ordner Team Manager](https://drive.google.com/drive/folders/1hh5zPTjCzEMraz4sxOVmjeG552XVWIvY) – **nicht produktiv freigegeben**.
+- PHP-Syntax und isolierte Smoke-Tests erfolgreich; echte WordPress-/Datenbank-, Rollen-, Theme- und Bedienungstests fehlen noch. Deployment auf Staging erst nach Umgebungsprüfung.
+- Die freie Eingabe der Saison in der MVP-Form ist nur eine erste technische Grenze; das vollständige `season`-/Trainingsdatenmodell bleibt gemäß [`DATA-STANDARD.md`](DATA-STANDARD.md) verbindliches Ziel.
+
 ## Main Content
 
 Verbindliches fachliches Zielbild:
