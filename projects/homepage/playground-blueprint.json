@@ -1,0 +1,37 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/",
+  "preferredVersions": {
+    "php": "8.2",
+    "wp": "latest"
+  },
+  "steps": [
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "git:directory",
+        "url": "https://github.com/vaan0011/tus-digital-organisation",
+        "path": "theme/tus-mingolsheim",
+        "ref": "feature/homepage-block-theme-v1",
+        "refType": "branch"
+      },
+      "options": {
+        "activate": true,
+        "targetFolderName": "tus-mingolsheim"
+      },
+      "progress": {
+        "caption": "TuS-Theme aus GitHub laden"
+      }
+    },
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "blogname": "TuS Mingolsheim – Theme-Test",
+        "blogdescription": "WordPress Playground Testumgebung"
+      }
+    },
+    {
+      "step": "login"
+    }
+  ]
+}
