@@ -1,0 +1,3 @@
+<?php
+if ( ! defined( 'ABSPATH' ) ) { exit; }
+?><!doctype html><html <?php language_attributes(); ?>><head><meta charset="<?php bloginfo( 'charset' ); ?>"><?php wp_head(); ?></head><body <?php body_class(); ?>><?php wp_body_open(); ?><main><h1><?php bloginfo( 'name' ); ?></h1><?php while ( have_posts() ) : the_post(); ?><article><h2><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h2><?php the_content(); ?></article><?php endwhile; ?></main><?php wp_footer(); ?></body></html>
