@@ -1,0 +1,3 @@
+# TuS Originaldesign als WordPress-Playground-Vorschau
+
+Die vollständige, unveränderte HTML-Originalvorlage aus Google Drive ist eingebunden. WordPress-PHP-Template `front-page.php` zeigt alle Bereiche und Interaktionen. **Staging/Demo, nicht produktiv.** Keine WP-Datenanbindung für Spiele, Teams, Mitgliedschaft oder Partner. Diese Version dient nur zur visuell originalgetreuen schnellen Freigabe und schrittweisen Optimierung. Das ausführlichere installierbare Theme ZIP 0.3.0 unterstützt zusätzlich WordPress Core Seiten/Beiträge/Archive. Kein Live-Deployment.
