@@ -1,0 +1,34 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/",
+  "preferredVersions": {
+    "php": "8.2",
+    "wp": "latest"
+  },
+  "steps": [
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "git:directory",
+        "url": "https://github.com/vaan0011/tus-digital-organisation",
+        "path": "theme/tus-mingolsheim-preview",
+        "ref": "feature/homepage-originaldesign-v03",
+        "refType": "branch"
+      },
+      "options": {
+        "activate": true,
+        "targetFolderName": "tus-mingolsheim-preview"
+      }
+    },
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "blogname": "TuS Mingolsheim – Originaldesign",
+        "blogdescription": "ROT. WEISS. HEIMAT. – vollständiger Theme-Prototyp"
+      }
+    },
+    {
+      "step": "login"
+    }
+  ]
+}
