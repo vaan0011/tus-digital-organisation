@@ -1,0 +1,46 @@
+/*
+Theme Name: TuS Mingolsheim
+Theme URI: https://www.tus-mingolsheim.de/
+Author: TuS Digital Organisation
+Description: Block-Theme für die TuS Mingolsheim Homepage, auf Basis des freigegebenen Designprototyps.
+Version: 0.1.0
+Requires at least: 6.5
+Requires PHP: 7.4
+Text Domain: tus-mingolsheim
+*/
+:root {--tus-primary: var(--wp--preset--color--primary);--tus-on-primary:#fff;--tus-surface:var(--wp--preset--color--surface);--tus-border:var(--wp--preset--color--border)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:6rem}
+body{margin:0}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #ffc441;outline-offset:3px}
+.tus-header{position:sticky;top:0;z-index:100;background:#170b11;color:#fff}
+.tus-header .wp-block-navigation a{color:inherit}
+.tus-header .wp-block-navigation .wp-block-navigation__responsive-container-open{color:#fff}
+.tus-brand{gap:.65rem}
+.tus-hero{position:relative;min-height:clamp(22rem,50vw,43rem);display:flex;align-items:end;background:linear-gradient(125deg,#170b11,#3a0918);color:#fff;overflow:hidden}
+.tus-hero h1{font-size:clamp(3rem,9vw,7.5rem);line-height:.95;max-width:13ch;letter-spacing:-.05em}
+.tus-hero .wp-block-buttons{margin-top:2rem}
+.tus-section{padding-block:clamp(3rem,7vw,6rem)}
+.tus-section h2{font-size:clamp(2rem,4vw,4rem);line-height:1.04;letter-spacing:-.035em}
+.tus-section--dark{background:#170b11;color:#fff}
+.tus-section--soft{background:#eef2f8}
+.tus-card{border:1px solid #dfe4ee;border-radius:1.1rem;padding:1.5rem;height:100%;background:#fff;color:#171824}
+.tus-card h3{margin-top:0}
+.tus-card a{font-weight:700}
+.tus-footer{background:#170b11;color:#fff;padding-block:3rem}
+.tus-footer a{color:inherit}
+.wp-block-post-featured-image img{aspect-ratio:16/9;object-fit:cover;border-radius:.75rem}
+@media (max-width:1023px){
+ .tus-header .wp-block-navigation__responsive-container:not(.is-menu-open){display:none!important}
+ .tus-header .wp-block-navigation__responsive-container-open{display:flex!important}
+ .tus-header .wp-block-navigation__responsive-container.is-menu-open{position:fixed;left:auto;right:0;top:0;bottom:0;width:min(88vw,26rem);height:100dvh;padding:1.5rem;background:#3a0918;color:#fff;box-shadow:-20vw 0 0 80vw rgba(0,0,0,.62)}
+ .tus-header .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content{align-items:flex-start}
+ .tus-header .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__container{align-items:flex-start;gap:1.1rem}
+ .tus-header .wp-block-navigation__responsive-container-close{color:#fff}
+ .tus-hero{min-height:32rem}
+}
+@media (min-width:1024px){
+ .tus-header .wp-block-navigation__responsive-container-open{display:none!important}
+ .tus-header .wp-block-navigation__responsive-container{display:block!important;position:static!important;width:auto!important}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
