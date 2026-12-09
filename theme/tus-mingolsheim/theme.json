@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {"contentSize":"800px","wideSize":"1280px"},
+    "color": {"palette":[
+      {"slug":"primary","name":"TuS Rot – Prototypwert","color":"#c8102e"},
+      {"slug":"contrast","name":"Text","color":"#171824"},
+      {"slug":"base","name":"Weiß","color":"#ffffff"},
+      {"slug":"surface","name":"Fläche","color":"#eef2f8"},
+      {"slug":"border","name":"Rand","color":"#dfe4ee"}
+    ]},
+    "typography": {"fontFamilies":[{"slug":"body","name":"Barlow (Fallback Arial)","fontFamily":"Barlow, Arial, Helvetica, sans-serif"}]},
+    "spacing":{"units":["px","rem","%","vw","vh"]}
+  },
+  "styles": {
+    "color":{"background":"var:preset|color|base","text":"var:preset|color|contrast"},
+    "typography":{"fontFamily":"var:preset|font-family|body","fontSize":"17px","lineHeight":"1.55"},
+    "elements":{"button":{"color":{"background":"var:preset|color|primary","text":"#ffffff"},"border":{"radius":"12px"},"typography":{"fontWeight":"700"}}},
+    "blocks":{"core/group":{"spacing":{"blockGap":"1.25rem"}}}
+  },
+  "templateParts":[{"name":"header","area":"header","title":"Header"},{"name":"footer","area":"footer","title":"Footer"}]
+}
