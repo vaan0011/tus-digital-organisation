@@ -202,3 +202,81 @@ Nächste Pflichtspiele laut fussball.de-Mannschaftsspielplänen (Abruf 09.11.202
 - Frauen: 15.11.2026, 18:00 Uhr – FC-Astoria Walldorf (flex) (Auswärts)
 
 **Offene Queue:** Pflichtspiele zwischen dem veralteten Saison-Checkpoint und dem 07./08.11.2026, einschließlich der noch nicht im Archiv sichtbaren vollständigen Berichte des 01.11.2026, einzeln verifizieren und auf bestehende Dokumente abgleichen; anschließend Gesamtbilanz und Tabellenstand sauber fortschreiben. Keine pauschale Fertigmeldung dieser Lücke. Für 07./08.11.2026 lag kein neuer Trainerkommentar vor.
+
+---
+
+## Verbindlicher Winter-Checkpoint – 21.12.2026
+
+Dieser Abschnitt ist der aktuelle reproduzierbare Saisonstand und ersetzt für die Fortsetzung der Matchday-Editor-Queue die älteren Zwischenstände und den redaktionellen Nachtrag vom 09.11.2026. Abgleich: offizielle FUSSBALL.DE-Mannschaftsseiten und verbindlicher Google-Drive-Ordner `Spielberichte`.
+
+### Herren 1 – aktueller Stand
+
+| Kategorie | Wert |
+|---|---:|
+| Wettbewerb | bfv-Kreisliga Bruchsal |
+| Spiele | 14 |
+| Siege / Unentschieden / Niederlagen | 8 / 1 / 5 |
+| Tore | 36:25 |
+| Punkte | 25 |
+| Tabellenplatz | 4 |
+| Letztes verarbeitetes Pflichtspiel | 29.11.2026 – VfR Kronau – TuS Mingolsheim 2:1 |
+| Nächstes bestätigtes Pflichtspiel | 14.03.2027, 15:00 Uhr – TSV Stettfeld – TuS Mingolsheim |
+
+### Herren 2 – aktueller Stand
+
+| Kategorie | Wert |
+|---|---:|
+| Wettbewerb | bfv-Kreisklasse B Bruchsal Staffel 2 |
+| Spiele | 14 |
+| Siege / Unentschieden / Niederlagen | 8 / 0 / 6 |
+| Tore | 45:29 |
+| Punkte | 24 |
+| Tabellenplatz | 4 |
+| Letztes verarbeitetes Pflichtspiel | 29.11.2026 – VfR Kronau 2 – TuS Mingolsheim 2 6:3 |
+| Nächstes bestätigtes Pflichtspiel | 14.03.2027, 13:00 Uhr – FV 1912 Wiesental 2 – TuS Mingolsheim 2 |
+
+### Frauen – aktueller Stand
+
+| Kategorie | Wert |
+|---|---:|
+| Mannschaft | SpG St. Leon / Mingolsheim |
+| Wettbewerb | bfv-Frauen Landesliga Staffel 1 |
+| Spiele | 10 |
+| Siege / Unentschieden / Niederlagen | 7 / 0 / 3 |
+| Tore | 26:13 |
+| Punkte | 21 |
+| Tabellenplatz | 2 |
+| Letztes verarbeitetes Pflichtspiel | 28.11.2026 – FSV Buckenberg – SpG St. Leon / Mingolsheim 1:0 |
+| Nächstes bestätigtes Pflichtspiel | 27.02.2027, 17:30 Uhr – Heidelberger SC – SpG St. Leon / Mingolsheim |
+
+### In diesem Lauf verarbeitete und nachgetragene Pflichtspiele
+
+| Datum | Team | Gegner | Ergebnis | Wettbewerb / Spieltag |
+|---|---|---|---:|---|
+| 01.11.2026 | Herren 1 | FC Germania Karlsdorf | 6:4 (3:0) | Kreisliga / 10 |
+| 01.11.2026 | Herren 2 | FC Germania Karlsdorf 2 | 4:0 (2:0) | Kreisklasse B / 10 |
+| 22.11.2026 | Herren 1 | TSV Rheinhausen | 1:2 (1:1) | Kreisliga / 13 |
+| 22.11.2026 | Herren 2 | TSV Rheinhausen 2 | 4:0 (0:0) | Kreisklasse B / 13 |
+| 22.11.2026 | Frauen | FSSV Karlsruhe (flex) | 2:0 (2:0) | Landesliga / 10 |
+| 28.11.2026 | Frauen | FSV Buckenberg | 0:1 (0:1) | Landesliga / 11 |
+| 29.11.2026 | Herren 1 | VfR Kronau | 1:2 (0:0) | Kreisliga / 14 |
+| 29.11.2026 | Herren 2 | VfR Kronau 2 | 3:6 (3:2) | Kreisklasse B / 14 |
+
+### Verifizierte Arbeitsprodukte
+
+| Berichtsblock | Vollständiger Spielbericht | Ortsblatt |
+|---|---|---|
+| 01.11.2026 | [Google Doc](https://docs.google.com/document/d/1LsUh9RVLchalwuHMIxmhVA2yiLcEV2KqXNLSfKEcyL0/edit) | [Google Doc](https://docs.google.com/document/d/1IGKpSQjV4I-ViB25ZR0pFewrBTYt4eBDoF60ZHRTQgU/edit) |
+| 22.11.2026 | [Google Doc](https://docs.google.com/document/d/1dZLVc1N0b5gqQwV2LDpvXjWyKtF97ewdrLHeA_ViS2o/edit) | [Google Doc](https://docs.google.com/document/d/1_tYAaYREGnOHVx80EIa0jKJReKjUEoQGaCoJ81NBfMI/edit) |
+| 28./29.11.2026 | [Google Doc](https://docs.google.com/document/d/14IHuceNvktOif32CM3g7-9ZXljHmTA2qTSJgLb043-o/edit) | [Google Doc](https://docs.google.com/document/d/1tGzpLOxLv3n52vpzIh5_qQp5FN6h3co17oRgml7aezk/edit) |
+
+### Queue- und Quellenstatus
+
+- Der offene Alt-Checkpoint vom 01.11.2026 wurde anhand der offiziellen Spieldaten nachgetragen.
+- Die vorhandenen Berichtsblöcke 18.10., 25.10., 08.11. und 15.11.2026 wurden im Drive-Archiv als echte Arbeitsprodukte verifiziert; keine Dubletten wurden angelegt.
+- Für die neu verarbeiteten Spiele lagen im Unterordner `Spielberichte/Trainerkommentare` keine terminlich passenden Trainer-Audiodateien vor. Die Dateien `TuS1_Stettfeld.m4a` und `TuS2_Wiensental2.m4a` gehören zum Spieltag 13.09.2026 und wurden nicht erneut verwendet.
+- Die Berichtstexte wurden deshalb im faktenbasierten Modus aus den offiziellen Spieldaten erstellt. Es wurden keine nicht belegten Spielszenen, Zitate oder taktischen Bewertungen ergänzt.
+- Der Frauen-Cutover 28.09.2026 bleibt unverändert. Die Frauen-Saison ist bis 28.11.2026 abgeglichen.
+- Vollständiger Verarbeitungsstand: Herren 1 und Herren 2 bis einschließlich 29.11.2026; Frauen bis einschließlich 28.11.2026.
+- Nächster Lauf: Abgleich ab den oben genannten nächsten bestätigten Pflichtspielen; keine Winterpausen-Dubletten erzeugen.
+
